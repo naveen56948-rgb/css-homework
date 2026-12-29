@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+           
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+        }
+    #hero{
+        display: flex;
+        justify-content: space-between;
+        background: darkblue;
+        color: yellowgreen;
+        border-bottom: 5px solid yellowgreen;
+        padding: 5px 30px;
+        align-items: center;
+        
+    }
+    .menu{
+        display: flex;
+        gap: 20px;
+    }
+    .menu a{
+        align-items: center;
+        text-decoration: none;
+        color: white;
+    } 
+    .menu:hover{
+        background-color: aquamarine;
+        border-radius: 10px;
+    }
+    #p2{
+        text-align: center;
+        background-color: rgba(168, 244, 5, 0.013);
+        color: yellowgreen;
+        border-radius: 10px;
+        font-size: 25px;
+        margin-left: 350px;
+        margin-right: 350px;
+        border: 1px solid yellowgreen;
+        padding: 15px 30px;
+
+    }
+    .nk{background: linear-gradient(135deg, #001d3d,#1e6091);
+        text-align: center;
+        font-style: bold;
+        color: white;
+        font-size: 30px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    #m{font-size: 18px;
+    font-style: normal;
+    color: white;
+    }
+    #K{border: 2px ;
+            background: yellowgreen;
+            color: #01121b;
+            margin-left: 400px;
+            margin-right: 400px;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 20px;
+            text-decoration: none;
+            text-align: center;
+            font-size: x-large;
+            font-weight: bold;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    #K a {
+        text-decoration: none;
+        color: balck;
+        font-weight: bold;
+
+    }
+    #h2{
+      font-size: 45px;
+      color: black;
+      font-family: 'Times New Roman', Times, serif;
+
+    }
+    .box1{
+      background: white;
+      border: 2px solid rgb(173, 172, 172);
+      border-top: 9px solid yellowgreen;
+      border-radius: 10px;
+      padding-top: 25px;
+      padding-left: 45px;
+      font-size: 25px;
+      margin-top: 50px;
+      height: 300px;
+      width: 1500px;
+    }
+    .box2{
+      overflow-y: scroll;
+      width: 1400px;
+      height: 130px;
+      background: rgb(250, 237, 222);
+      border: 1px solid gray;
+      border-radius: 5px;
+      margin-top: 50px;
+      padding-top: 10px;
+      padding-left: 30px;
+      font-size: 20px;
+      font-family: 'Times New Roman', Times, serif;}
+    #p{
+      font-family: 'Times New Roman', Times, serif;
+    }
+    .courts{background-color: #1e6091;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;}
+      .grid{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+      }
+      .container{
+        background: white;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 5px solid #2563eb;
+      }
+      .grid{grid-template-columns: repeat(3, 1fr);}
+        
+    </style>
+</head>
+<body>
+    <header id="hero">
+    <p id="p1"><strong>APEX ARENA</strong></p>
+    <nav class="menu">
+    
+        <a href="#specs">Court Specs and Rules</a>
+        <a href="#courts">Available Courts</a>
+        <a href="#coaching">Coaching Programs</a>
+        <a href="#pricing">Hourly Tariffs</a>
+        <a href="#booking">Book Slot</a>            
+      
+    </nav>
+  </header>
+
+  <main>
+    <section class="nk">
+        <br><br>
+      <p id="p2">Indoor Courts &amp; Box Turf Facility</p>
+      <h1 style="font-size: 80px;">Synthetic Badminton Courts and Turf Arena</h1>
+      <p id="m">Book morning or evening badminton rallies and 5-a-side turf matches using a clean, <br>static HTML structure with semantic sections, tables, and forms.</p>
+      <p id="K"><a href="#booking">Reserve Court Slot</a></p><br>
+    </section>
+
+    <hr>
+
+    <section class="specs">
+     
+      <h2 id="h2">Facility Standards and Court Etiquette</h2>
+       <div class="box1">
+      <p id="p">Our indoor arena features cushioned synthetic court surfaces and overhead lighting for clear visibility during day and evening sessions.</p>
+        <div class="box2">
+      <h3>Arena Guidelines</h3>
+      <ol>
+        <li>Non-marking indoor shoes are required on all badminton courts.</li>
+        <li>Peak slots run in 60-minute blocks starting at 06:00 PM sharp.</li>
+        <li>Turf bookings include boundary nets and match setup access.</li>
+        <li>Slot changes requested at least 4 hours in advance can be rescheduled easily.</li>
+      </ol>
+      </div>
+      </div>
+    </section>
+
+    <hr>
+
+    <section class="courts">
+      <h2 style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; font-weight: bold; color: black; font-size: 20px;">Available Courts and Arenas</h2>
+      <div class="grid">
+        <div class="container">
+      <article>
+        <h3>Court 01 and 02 &mdash; Pro Synthetic</h3>
+        <p><strong>Status:</strong> Available Now</p>
+        <p>Cushioned synthetic court surface with generous ceiling height for high clears and smashes.</p>
+      </article>
+      </div>
+      <div class="container">
+      <article>
+        <h3>Court 03 and 04 &mdash; Hybrid Wood</h3>
+        <p><strong>Status:</strong> 2 Slots Left</p>
+        <p>Shock-absorbing court surface suited for intense footwork training and doubles matches.</p>
+      </article></div>
+      <div class="container">
+      <article>
+        <h3>Arena Turf &mdash; 5-a-Side Box</h3>
+        <p><strong>Status:</strong> Open Till 11 PM</p>
+        <p>Enclosed artificial turf pitch built for fast-paced 5-a-side games and practice sessions.</p>
+      </article></div></div>
+      <br>
+    </section>
+
+    <hr>
+
+    <section id="coaching">
+      <h2>Academy Training Programs</h2>
+      <ul>
+        <li><strong>Beginner Footwork Batch:</strong> Learn split-step timing, forehand and backhand grips, and basic court movement.</li>
+        <li><strong>Intermediate Rally and Smash:</strong> Practice feeding drills, net play, and doubles positioning.</li>
+        <li><strong>Weekend Adult Sparring:</strong> Organized weekend matches for recreational and club players.</li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <section id="pricing">
+      <h2>Hourly Court Tariff</h2>
+      <table border="1">
+        <thead>
+          <tr>
+            <th scope="col">Time Window</th>
+            <th scope="col">Badminton Court (Per Hour)</th>
+            <th scope="col">5-a-Side Turf (Per Hour)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>06:00 AM &ndash; 10:00 AM (Morning)</td>
+            <td>&#8377;450</td>
+            <td>&#8377;900</td>
+          </tr>
+          <tr>
+            <td>10:00 AM &ndash; 05:00 PM (Off-Peak)</td>
+            <td>&#8377;350</td>
+            <td>&#8377;700</td>
+          </tr>
+          <tr>
+            <td>05:00 PM &ndash; 11:00 PM (Prime Hours)</td>
+            <td>&#8377;550</td>
+            <td>&#8377;1,200</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr>
+
+    <section id="booking">
+      <h2>Instant Court Reservation</h2>
+      <form action="#" method="post">
+        <p>
+          <label for="player-name">Player or Captain Name</label><br>
+          <input type="text" id="player-name" name="player_name" placeholder="Enter name" required>
+        </p>
+        <p>
+          <label for="court-type">Select Facility</label><br>
+          <select id="court-type" name="court_type">
+            <option value="synthetic">Badminton &mdash; Pro Synthetic</option>
+            <option value="wood">Badminton &mdash; Hybrid Wood</option>
+            <option value="turf">5-a-Side Box Turf</option>
+          </select>
+        </p>
+        <p>
+          <label for="slot-time">Preferred Time</label><br>
+          <input type="time" id="slot-time" name="slot_time" value="19:00" required>
+        </p>
+        <p>
+          <button type="submit">Lock Slot Now</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <hr>
+
+  <footer>
+    <p><a href="#hero">Back to Top</a></p>
+    <p>&copy; 2026 Apex Badminton and Turf Arena, Hyderabad. Static pure HTML reference page.</p>
+  </footer>
+</body>
+</html>
